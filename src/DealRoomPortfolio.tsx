@@ -502,11 +502,7 @@ export function DealRoomPortfolio() {
         <section
           className="deal-section deal-section--obsidian hero-cold-open"
           id="chapter-00"
-          ref={heroRef}
         >
-          {/* Interactive Constellation Nodes & Connection Lines Canvas */}
-          <HeroConstellation />
-
           {/* Faint oversized BUILDER outline parallax */}
           <div className="hero-bg-letters" aria-hidden="true">
             BUILDER
@@ -518,11 +514,6 @@ export function DealRoomPortfolio() {
             {/* Spotlight Mask Headline */}
             <div className="hero-spotlight-wrap">
               <h1 className="hero-headline hero-headline--base">
-                {dealRoomData.profile.heroLinePrefix}{' '}
-                <span className="brass-italic">{dealRoomData.profile.heroLineHighlight}</span>{' '}
-                {dealRoomData.profile.heroLineSuffix}
-              </h1>
-              <h1 className="hero-headline hero-headline--spotlight" aria-hidden="true">
                 {dealRoomData.profile.heroLinePrefix}{' '}
                 <span className="brass-italic">{dealRoomData.profile.heroLineHighlight}</span>{' '}
                 {dealRoomData.profile.heroLineSuffix}
