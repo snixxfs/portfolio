@@ -528,8 +528,6 @@ export function DealRoomPortfolio() {
               <a
                 href={`mailto:${dealRoomData.profile.email}`}
                 className="deal-btn-solid"
-                onMouseEnter={() => onInteractiveEnter('Email')}
-                onMouseLeave={onInteractiveLeave}
               >
                 Email me
               </a>
@@ -537,8 +535,6 @@ export function DealRoomPortfolio() {
                 href="#chapter-03"
                 className="deal-link-text"
                 onClick={(e) => { e.preventDefault(); scrollTo('chapter-03') }}
-                onMouseEnter={() => onInteractiveEnter('View')}
-                onMouseLeave={onInteractiveLeave}
               >
                 See the work →
               </a>
@@ -565,8 +561,6 @@ export function DealRoomPortfolio() {
                   href={`#${item.targetChapter}`}
                   className="ledger-col"
                   onClick={(e) => { e.preventDefault(); scrollTo(item.targetChapter) }}
-                  onMouseEnter={() => onInteractiveEnter('Proof')}
-                  onMouseLeave={onInteractiveLeave}
                 >
                   <div className="ledger-col__num tabular">{item.number}</div>
                   <div className="ledger-col__label">{item.label}</div>
@@ -809,8 +803,6 @@ export function DealRoomPortfolio() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="build-row"
-                    onMouseEnter={() => onInteractiveEnter('Open')}
-                    onMouseLeave={onInteractiveLeave}
                   >
                     <div className="build-row__meta">
                       <span className="build-row__year tabular">{proj.year}</span>
@@ -848,8 +840,6 @@ export function DealRoomPortfolio() {
               target="_blank"
               rel="noopener noreferrer"
               className="builds-footer-link"
-              onMouseEnter={() => onInteractiveEnter('Profile')}
-              onMouseLeave={onInteractiveLeave}
             >
               Everything else is on GitHub ↗
             </a>
@@ -914,8 +904,6 @@ export function DealRoomPortfolio() {
                 type="button"
                 className="close-email-btn"
                 onClick={copyEmailToClipboard}
-                onMouseEnter={() => onInteractiveEnter('Copy')}
-                onMouseLeave={onInteractiveLeave}
                 aria-label={`Copy email address ${dealRoomData.profile.email}`}
               >
                 <span className="close-email-link" ref={emailLinkRef}>
