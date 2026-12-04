@@ -24,7 +24,7 @@ const RULES: [string, (el: Element, i: number) => string | null][] = [
   ['.brand-row', (el) => BRANDS[text(el, '.brand-row__name')] ?? null],
   ['.vc-constellation-wrap h3', () => "15 VC funds. He's in the room 🏦"],
   ['.vc-card', (el) => (text(el, '.vc-card__name') === 'State Bank of India' ? 'State Bank of India. Yes, THAT SBI 🏦' : null)],
-  ['.room-panel', (_, i) => (i === 1 ? 'ECell PRESIDENT. He runs the room. 👑' : null)],
+  ['.room-panel', (_, i) => (i === 1 ? 'ECell PRESIDENT. GG, no re.' : null)],
   ['.build-row', (el) => BUILDS[text(el, '.build-row__title')] ?? null],
   ['.close-headline', () => HIRE_LINE],
 ]
