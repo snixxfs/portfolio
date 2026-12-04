@@ -43,8 +43,6 @@ export function DealRoomPortfolio() {
 
   const [selectedBrandCategory, setSelectedBrandCategory] = useState<string>('All')
   const [copiedEmail, setCopiedEmail] = useState(false)
-  const [cursorHover, setCursorHover] = useState(false)
-  const [cursorLabel, setCursorLabel] = useState('')
 
   // Live GitHub metadata cache
   const [repoMeta, setRepoMeta] = useState<Record<string, RepoLiveMeta>>({})
@@ -362,17 +360,7 @@ export function DealRoomPortfolio() {
     navigator.clipboard.writeText(dealRoomData.profile.email).then(() => {
       setCopiedEmail(true)
       setTimeout(() => setCopiedEmail(false), 2400)
-    })
-  }
-
-  const onInteractiveEnter = (label: string) => {
-    setCursorHover(true)
-    setCursorLabel(label)
-  }
-
-  const onInteractiveLeave = () => {
-    setCursorHover(false)
-    setCursorLabel('')
+    }, mail)
   }
 
   return (
