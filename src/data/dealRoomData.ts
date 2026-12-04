@@ -300,7 +300,7 @@ export const dealRoomData = {
         'Domain Winner at AI Build Sprint. Autonomous claim verification, fraud scoring classifier, and computer vision damage inspection engine in under 2.5s.',
       stack: ['Python', 'FastAPI', 'Computer Vision', 'OpenRouter', 'React'],
       year: '2026',
-      repoUrl: 'https://github.com/snixxfs/ai-insurance-claim',
+      repoUrl: 'https://github.com/snixxfs', // repo 'ai-insurance-claim' not public yet: link the profile instead of a 404
       defaultLanguage: 'Python',
       defaultStars: 14,
       defaultUpdated: 'Feb 2026',
@@ -312,7 +312,7 @@ export const dealRoomData = {
         'Autonomous solar-hybrid IoT rover with ESP8266, 3-DOF robotic arm, ultrasonic rangefinders and soil-moisture sensor fusion achieving 90% sorting accuracy.',
       stack: ['C++', 'ESP8266', 'Kinematics', 'Solar Hardware'],
       year: '2025',
-      repoUrl: 'https://github.com/snixxfs/waste-rover',
+      repoUrl: 'https://github.com/snixxfs', // repo 'waste-rover' not public yet: link the profile instead of a 404
       defaultLanguage: 'C++',
       defaultStars: 8,
       defaultUpdated: 'Oct 2025',
@@ -336,7 +336,7 @@ export const dealRoomData = {
         'Autonomous Telegram agent parsing pitch synopses, running TAM calculations, competitive moat audits and investor risk synthesis for 100+ student founders.',
       stack: ['Python', 'Telegram API', 'OpenRouter', 'Mistral-Large'],
       year: '2025',
-      repoUrl: 'https://github.com/snixxfs/startup-evaluator',
+      repoUrl: 'https://github.com/snixxfs', // repo 'startup-evaluator' not public yet: link the profile instead of a 404
       defaultLanguage: 'Python',
       defaultStars: 9,
       defaultUpdated: 'Nov 2025',
@@ -348,7 +348,7 @@ export const dealRoomData = {
         'Conversational financial engine ingesting annual salary breakdowns, parsing Section 87A deductions, and comparing New vs Old tax regimes in under 3 seconds.',
       stack: ['Python', 'Mistral 7B', 'Financial Rules', 'FastAPI'],
       year: '2025',
-      repoUrl: 'https://github.com/snixxfs/tax-assistant',
+      repoUrl: 'https://github.com/snixxfs', // repo 'tax-assistant' not public yet: link the profile instead of a 404
       defaultLanguage: 'Python',
       defaultStars: 6,
       defaultUpdated: 'Dec 2025',
@@ -360,7 +360,7 @@ export const dealRoomData = {
         'Quantitative backtesting engine evaluating EMA200 & RSI crossover mechanics across 30 days of 15m Bitcoin candles with equity curves and Sharpe estimates.',
       stack: ['Python', 'Pandas', 'NumPy', 'Matplotlib'],
       year: '2025',
-      repoUrl: 'https://github.com/snixxfs/btc-backtester',
+      repoUrl: 'https://github.com/snixxfs', // repo 'btc-backtester' not public yet: link the profile instead of a 404
       defaultLanguage: 'Python',
       defaultStars: 7,
       defaultUpdated: 'Aug 2025',
@@ -372,7 +372,7 @@ export const dealRoomData = {
         'Production community portal for Google Developer Group RVU supporting hackathon registrations, live schedule feeds, and speaker archives.',
       stack: ['HTML5', 'Modern CSS', 'JavaScript ES6+', 'Render CI/CD'],
       year: '2025',
-      repoUrl: 'https://github.com/snixxfs/gdg-rvu',
+      repoUrl: 'https://github.com/snixxfs', // repo 'gdg-rvu' not public yet: link the profile instead of a 404
       liveUrl: 'https://gdg-rvu.onrender.com',
       defaultLanguage: 'JavaScript',
       defaultStars: 12,
