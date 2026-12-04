@@ -585,7 +585,7 @@ export function DealRoomPortfolio() {
             <h2 className="serif" style={{ fontSize: 'clamp(2.8rem, 6vw, 5.5rem)', color: 'var(--ink)', marginBottom: '16px' }}>
               Closing without warm <span className="brass-italic">introductions</span>.
             </h2>
-            <p style={{ color: 'rgba(10,18,16,0.65)', fontSize: 'clamp(15px, 1.3vw, 18px)', maxWidth: '58ch', marginBottom: '32px', lineHeight: 1.5 }}>
+            <p style={{ color: 'var(--stone)', fontSize: 'clamp(15px, 1.3vw, 18px)', maxWidth: '58ch', marginBottom: '32px', lineHeight: 1.5 }}>
               How a student engineer closed 18 marquee corporate partners and ₹13,00,000 in capital through disciplined 30-day cold outreach cycles. Execution speed, not institutional pedigree.
             </p>
 
@@ -626,7 +626,7 @@ export function DealRoomPortfolio() {
             <div className="close-timeline">
               <div className="close-timeline__header">
                 <span className="small-caps" style={{ color: 'var(--brass)' }}>How a close works</span>
-                <span className="small-caps" style={{ color: 'rgba(10,18,16,0.6)' }}>30-day cycles · Kalpavikas 1.0 & 2.0</span>
+                <span className="small-caps" style={{ color: 'var(--stone)' }}>30-day cycles · Kalpavikas 1.0 & 2.0</span>
               </div>
               <div className="close-timeline__steps">
                 <div className="close-timeline__step">
@@ -666,7 +666,7 @@ export function DealRoomPortfolio() {
               <h3 className="serif" style={{ fontSize: 'clamp(2.4rem, 4.8vw, 4.4rem)', color: 'var(--ink)', marginBottom: '14px' }}>
                 15 venture funds & ecosystem <span className="brass-italic">partners</span>.
               </h3>
-              <p style={{ color: 'rgba(10,18,16,0.65)', fontSize: 'clamp(15px, 1.3vw, 18px)', maxWidth: '62ch', marginBottom: '36px', lineHeight: 1.5 }}>
+              <p style={{ color: 'var(--stone)', fontSize: 'clamp(15px, 1.3vw, 18px)', maxWidth: '62ch', marginBottom: '36px', lineHeight: 1.5 }}>
                 Institutional venture capital funds, angel syndicates, institutional banks, and state innovation authorities interfaced directly through my operations at CEDAT and the Startup World Cup.
               </p>
 
