@@ -365,6 +365,14 @@ export function DealRoomPortfolio() {
 
   return (
     <div className="deal-room-root">
+      <SceneBoundary>
+        <Suspense fallback={null}>
+          <RobotScene reduced={reduced} />
+        </Suspense>
+      </SceneBoundary>
+
+      <NeoCursor />
+
       {/* Film Grain Texture Overlay */}
       <div className="deal-grain" aria-hidden="true" />
 
