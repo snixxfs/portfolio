@@ -236,8 +236,16 @@ export function DealRoomPortfolio() {
       }
     }
 
-    window.addEventListener('scroll', handleScroll, { passive: true })
-    return () => window.removeEventListener('scroll', handleScroll)
+    // at most once per frame: the layout reads above are expensive to repeat per scroll event
+    let raf = 0
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(() => { raf = 0; handleScroll() })
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      cancelAnimationFrame(raf)
+    }
   }, [])
 
   // 8. Stacking Panels scrub scale & dim (Chapter 02: The Rooms)
