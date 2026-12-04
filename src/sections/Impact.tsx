@@ -100,7 +100,7 @@ export function Impact({ reduced }: ImpactProps) {
 
             <div className="impact__bento-brands">
               <span className="impact__bento-brand">Mercedes-Benz</span>
-              <span className="impact__bento-brand">Cisco</span>
+              <span className="impact__bento-brand">Casio</span>
               <span className="impact__bento-brand">Mahindra</span>
               <span className="impact__bento-brand">Red Bull</span>
               <span className="impact__bento-brand">TVS Motors</span>

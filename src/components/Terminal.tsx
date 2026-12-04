@@ -145,7 +145,7 @@ export function Terminal({ open, reduced, onClose, onThemeCycle }: TerminalProps
         case 'sponsors':
         case 'brands':
           push('Corporate Partnerships Closed: ₹13L+ across 20 brands', 'accent')
-          push('  Tier-1 Corporates: Mercedes-Benz, Cisco, TVS Motors, Red Bull, Nokia, HP, Mahindra')
+          push('  Tier-1 Corporates: Mercedes-Benz, Casio, TVS Motors, Red Bull, Nokia, HP, Mahindra')
           push('  Tech & EdTech: ixigo, CodeChef, Physics Wallah, JustVend, RunAnywhere, MileTech')
           push('  Strategy: 100% direct cold outreach, stakeholder negotiations, delivered on-time.')
           break

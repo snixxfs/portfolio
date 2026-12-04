@@ -67,7 +67,7 @@ export const aboutSection = {
   headline: 'Where technical rigor, venture economics, and executive leadership converge.',
   paragraphs: [
     "I study Computer Science & Engineering at RV University with an honors focus on **Artificial Intelligence & Machine Learning** and a minor in Finance. Rather than confining myself to software sandboxes, I operate across three high-leverage domains: **applied AI engineering**, **venture capital dealmaking**, and **ecosystem leadership**.",
-    "As **President of ECell**, I direct campus engagement, strategic partnerships, and student founder initiatives. Concurrently at **CEDAT**, I oversee projects connecting Bengaluru's startup ecosystem with institutional venture funds and angel networks. Having secured ₹13 lakh in sponsorships from 20 premier brands including Mercedes-Benz and Cisco, and served as one of three main coordinators of Argonyx '26—a 24-hour hackathon with 220+ teams across 5 countries—I prioritize execution speed and precision.",
+    "As **President of ECell**, I direct campus engagement, strategic partnerships, and student founder initiatives. Concurrently at **CEDAT**, I oversee projects connecting Bengaluru's startup ecosystem with institutional venture funds and angel networks. Having secured ₹13 lakh in sponsorships from 20 premier brands including Mercedes-Benz and Casio, and served as one of three main coordinators of Argonyx '26—a 24-hour hackathon with 220+ teams across 5 countries—I prioritize execution speed and precision.",
     "On the engineering front, I architect systems that deliver tangible real-world value: from an **autonomous IoT rover sorting waste at 90% accuracy** to a **Top-5 award-winning AI Insurance Claim Automation engine**, algorithmic crypto analytics pipelines, and LLM orchestration tools.",
   ] as const,
   terminalHeading: 'Executive Telemetry // Operational Overview',
@@ -117,7 +117,7 @@ export const impactSection = {
       suffix: '+',
       label: 'Enterprise Brands Signed',
       sublabel: 'Fortune 500 & Global OEMs',
-      description: 'Mercedes-Benz, TVS Motors, Red Bull, Cisco, Nokia, ixigo, CodeChef, HP, JustVend, and Physics Wallah.',
+      description: 'Mercedes-Benz, TVS Motors, Red Bull, Casio, Nokia, ixigo, CodeChef, HP, JustVend, and Physics Wallah.',
     },
     {
       value: 'Domain Winner',
@@ -265,7 +265,7 @@ export const hatsSection = {
         {
           big: '20 Brands',
           title: 'Tier-1 Enterprise Logos Signed',
-          text: 'Built brand partnerships with Mercedes-Benz, Cisco, Mahindra, Red Bull, TVS Motors, Nokia, ixigo, CodeChef, and HP.',
+          text: 'Built brand partnerships with Mercedes-Benz, Casio, Mahindra, Red Bull, TVS Motors, Nokia, ixigo, CodeChef, and HP.',
           tags: ['Cold Outreach', 'Brand Partnerships', 'Contracts'],
         },
         {
@@ -373,7 +373,7 @@ export const experienceSection = {
       badge: '₹13L CLOSED',
       bullets: [
         'Secured ₹13 lakh in sponsorships from 20 brands, comprising ₹2.8 lakh in cash and ₹10.2 lakh in-kind contributions.',
-        'Built brand partnerships with companies including Mercedes-Benz, Cisco, Mahindra, Red Bull, TVS Motors, Nokia, ixigo, CodeChef, and HP.',
+        'Built brand partnerships with companies including Mercedes-Benz, Casio, Mahindra, Red Bull, TVS Motors, Nokia, ixigo, CodeChef, and HP.',
       ],
     },
     {
@@ -473,7 +473,7 @@ export const brandsSection = {
   caption: '20 marquee logos closed through cold outreach and executive pitches across Kalpavikas editions.',
   brands: [
     { name: 'Mercedes-Benz', category: 'Luxury Automotive' },
-    { name: 'Cisco', category: 'Enterprise Networking' },
+    { name: 'Casio', category: 'Consumer Electronics' },
     { name: 'Red Bull', category: 'Energy & Lifestyle' },
     { name: 'Nokia', category: 'Telecommunications' },
     { name: 'TVS Motors', category: 'Automotive OEM' },

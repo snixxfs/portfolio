@@ -59,7 +59,7 @@ export const personalData = {
   role: 'President, ECell RV University',
   secondaryRole: 'CSE (AI & ML) Student · Builder',
   email: 'ayushak12n@gmail.com',
-  heroIntro: "I'm the student who got Mercedes-Benz, Cisco and Red Bull to say yes to a college fest.",
+  heroIntro: "I'm the student who got Mercedes-Benz, Casio and Red Bull to say yes to a college fest.",
   heroSticker: 'President, ECell RV',
   heroMonogram: 'AK',
   location: 'Bengaluru, India',
@@ -104,7 +104,7 @@ export const personalData = {
 
   aboutText: [
     "Most college fest organizers ask for small club budgets. I didn't want club budgets.",
-    "I spent 30-day outreach cycles cold-pitching executives at Mercedes-Benz, Cisco, TVS Motors and Red Bull until ₹13,00,000 in capital and high-value partnerships were locked.",
+    "I spent 30-day outreach cycles cold-pitching executives at Mercedes-Benz, Casio, TVS Motors and Red Bull until ₹13,00,000 in capital and high-value partnerships were locked.",
     "Beyond student leadership, I engineer machine learning pipelines, co-lead operations for the AWS Student Builders Group, and support venture initiatives interfacing with founder dealflows at CEDAT.",
   ],
 
@@ -191,7 +191,7 @@ export const personalData = {
 
   brands: [
     { name: 'Mercedes-Benz', category: 'Automotive', logoText: 'MERCEDES-BENZ' },
-    { name: 'Cisco', category: 'Tech', logoText: 'CISCO' },
+    { name: 'Casio', category: 'Tech', logoText: 'CASIO' },
     { name: 'Red Bull', category: 'Lifestyle & F&B', logoText: 'RED BULL' },
     { name: 'Nokia', category: 'Tech', logoText: 'NOKIA' },
     { name: 'TVS Motors', category: 'Automotive', logoText: 'TVS' },
