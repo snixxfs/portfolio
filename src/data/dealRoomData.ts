@@ -128,7 +128,7 @@ export const dealRoomData = {
   // Marquee brands ticker (shown in Chapter 01)
   marqueeBrands: [
     'Mercedes-Benz',
-    'Cisco',
+    'Casio',
     'Red Bull',
     'Nokia',
     'TVS Motors',
@@ -150,7 +150,7 @@ export const dealRoomData = {
   // Chapter 01: The Closes (18 verified corporate sponsor brands with categories)
   brands: [
     { index: '01', name: 'Mercedes-Benz', category: 'Automotive & Industrial', type: 'Cash + In-Kind' },
-    { index: '02', name: 'Cisco', category: 'Tech & Telecom', type: 'Cash' },
+    { index: '02', name: 'Casio', category: 'Tech & Telecom', type: 'Cash' },
     { index: '03', name: 'Red Bull', category: 'Lifestyle & F&B', type: 'In-Kind' },
     { index: '04', name: 'Nokia', category: 'Tech & Telecom', type: 'Cash' },
     { index: '05', name: 'TVS Motors', category: 'Automotive & Industrial', type: 'Cash' },
@@ -218,7 +218,7 @@ export const dealRoomData = {
       outcomes: [
         'Progressed from Head to Director of Partnerships to President, directing strategic partnerships, campus venture engagement, and student founder initiatives.',
         'Closed ₹13,00,000 across Kalpavikas 1.0 and 2.0 (₹5L in year one, scaled to ₹8L in year two, +60% YoY) through disciplined 30-day cold outreach sprints.',
-        'Structured institutional deals with 20 corporate partners including Mercedes-Benz, Cisco, TVS Motors, and Red Bull with zero prior warm introductions.',
+        'Structured institutional deals with 20 corporate partners including Mercedes-Benz, Casio, TVS Motors, and Red Bull with zero prior warm introductions.',
       ],
       metric: {
         value: '₹13L',
