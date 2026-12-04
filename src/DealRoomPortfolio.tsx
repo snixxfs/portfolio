@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useMemo } from 'react'
+import { useEffect, useRef, useState, useMemo, lazy, Suspense, Component, type ReactNode } from 'react'
 import {
   dealRoomData,
   type BrandDeal,
@@ -9,8 +9,20 @@ import {
 } from './data/dealRoomData'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import Lenis from 'lenis'
-import { HeroConstellation } from './components/HeroConstellation'
+import { useReducedMotion } from './hooks/useReducedMotion'
+import { NeoCursor } from './components/NeoCursor'
+
+// 3D robot loads after first paint so the text shows instantly
+const RobotScene = lazy(() =>
+  import('./effects/RobotScene').catch(() => ({ default: () => <></> })),
+)
+
+// If WebGL is unavailable or crashes, drop the scene and keep the site (CSS gradient fallback)
+class SceneBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false }
+  static getDerivedStateFromError() { return { failed: true } }
+  render() { return this.state.failed ? null : this.props.children }
+}
 
 gsap.registerPlugin(ScrollTrigger)
 
