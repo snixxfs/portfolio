@@ -11,16 +11,16 @@
    ============================================================ */
 
 :root {
-  --obsidian: #0A1210;
+  --obsidian: #06050C;
   --bone: #EDE8DC;
-  --bone-2: #E2DCCB;
-  --brass: #B8975A;
-  --brass-hi: #D4B67A;
-  --stone: #8A8F88;
-  --ink: #0A1210;
+  --bone-2: rgba(255, 255, 255, 0.04);
+  --brass: #A78BFA;
+  --brass-hi: #67E8F9;
+  --stone: #A3A3B8;
+  --ink: #EDE8DC;
 
   --rule-dark: rgba(237, 232, 220, 0.14);
-  --rule-light: rgba(10, 18, 16, 0.16);
+  --rule-light: rgba(237, 232, 220, 0.16);
 
   --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
   --font-body: 'Inter Tight', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
