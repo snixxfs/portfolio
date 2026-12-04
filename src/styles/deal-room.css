@@ -604,7 +604,7 @@ html.lenis, html.lenis body {
 }
 
 .deal-section--bone .chapter-label-name {
-  color: rgba(10, 18, 16, 0.55);
+  color: rgba(237, 232, 220, 0.55);
 }
 
 /* ------------------------------------------------------------
@@ -876,7 +876,7 @@ html.lenis, html.lenis body {
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: rgba(10, 18, 16, 0.5);
+  color: rgba(237, 232, 220, 0.5);
   cursor: pointer;
   padding-bottom: 4px;
   position: relative;
@@ -900,7 +900,7 @@ html.lenis, html.lenis body {
 .brand-counter {
   font-family: var(--font-mono);
   font-size: 12px;
-  color: rgba(10, 18, 16, 0.55);
+  color: rgba(237, 232, 220, 0.55);
 }
 
 /* Full-width table rows */
@@ -939,7 +939,7 @@ html.lenis, html.lenis body {
 .brand-row__idx {
   font-family: var(--font-mono);
   font-size: 12px;
-  color: rgba(10, 18, 16, 0.45);
+  color: rgba(237, 232, 220, 0.45);
 }
 
 .brand-row__name {
@@ -955,7 +955,7 @@ html.lenis, html.lenis body {
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: rgba(10, 18, 16, 0.6);
+  color: rgba(237, 232, 220, 0.6);
 }
 
 .brand-row__type {
@@ -1010,7 +1010,7 @@ html.lenis, html.lenis body {
   font-family: var(--font-body);
   font-size: 14px;
   line-height: 1.5;
-  color: rgba(10, 18, 16, 0.65);
+  color: rgba(237, 232, 220, 0.65);
 }
 
 /* ------------------------------------------------------------
@@ -1043,7 +1043,7 @@ html.lenis, html.lenis body {
 
 .vc-card {
   background-color: var(--bone-2);
-  border: 1px solid rgba(10, 18, 16, 0.12);
+  border: 1px solid rgba(237, 232, 220, 0.12);
   padding: 22px;
   display: flex;
   flex-direction: column;
@@ -1055,7 +1055,7 @@ html.lenis, html.lenis body {
 .vc-card:hover {
   transform: translateY(-2px);
   border-color: var(--brass);
-  box-shadow: 0 6px 18px rgba(10, 18, 16, 0.06);
+  box-shadow: 0 6px 18px rgba(237, 232, 220, 0.06);
 }
 
 .vc-card--featured {
@@ -1073,7 +1073,7 @@ html.lenis, html.lenis body {
 .vc-card__num {
   font-family: var(--font-mono);
   font-size: 11px;
-  color: rgba(10, 18, 16, 0.45);
+  color: rgba(237, 232, 220, 0.45);
 }
 
 .vc-card__badge {
@@ -1099,7 +1099,7 @@ html.lenis, html.lenis body {
 .vc-card__tag {
   font-family: var(--font-body);
   font-size: 12px;
-  color: rgba(10, 18, 16, 0.62);
+  color: rgba(237, 232, 220, 0.62);
   line-height: 1.4;
 }
 
@@ -1133,7 +1133,7 @@ html.lenis, html.lenis body {
 .vc-meta-lbl {
   font-family: var(--font-body);
   font-size: 12px;
-  color: rgba(10, 18, 16, 0.6);
+  color: rgba(237, 232, 220, 0.6);
   letter-spacing: 0.04em;
 }
 
@@ -1368,12 +1368,12 @@ html.lenis, html.lenis body {
 .build-row:hover .build-row__year,
 .build-row:hover .build-row__desc,
 .build-row:hover .build-row__stat {
-  color: rgba(10, 18, 16, 0.65);
+  color: rgba(237, 232, 220, 0.65);
 }
 
 .build-row:hover .build-row__tag {
   color: var(--ink);
-  border-color: rgba(10, 18, 16, 0.25);
+  border-color: rgba(237, 232, 220, 0.25);
 }
 
 .build-row:hover .build-row__arrow {
@@ -1515,7 +1515,7 @@ html.lenis, html.lenis body {
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  color: rgba(10, 18, 16, 0.6);
+  color: rgba(237, 232, 220, 0.6);
   margin-bottom: clamp(40px, 5vw, 64px);
 }
 
@@ -1589,7 +1589,7 @@ html.lenis, html.lenis body {
 .voice-card__source {
   font-family: var(--font-body);
   font-size: 11px;
-  color: rgba(10, 18, 16, 0.55);
+  color: rgba(237, 232, 220, 0.55);
 }
 
 @media (max-width: 1024px) {
