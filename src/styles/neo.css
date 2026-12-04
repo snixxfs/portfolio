@@ -1,0 +1,274 @@
+/* ============================================================
+   NEO LAYER — black + acid lime, a robot sidekick on top.
+   Loaded after deal-room.css; overrides only, no new structure.
+   ============================================================ */
+
+:root {
+  --lime: #c6ff00;
+  --lime-dim: rgba(198, 255, 0, 0.14);
+  --lime-line: rgba(198, 255, 0, 0.35);
+  --card: rgba(16, 16, 16, 0.86);
+  --card-hi: rgba(24, 24, 24, 0.94);
+  --line: rgba(255, 255, 255, 0.08);
+  --radius: 18px;
+
+  /* retune the base design tokens */
+  --obsidian: #050505;
+  --bone: #f2f2ee;
+  --stone: #9c9c96;
+  --brass: #c6ff00;
+  --brass-hi: #e5ff7a;
+  --ink: #f2f2ee;
+  --rule-dark: rgba(255, 255, 255, 0.1);
+  --rule-light: rgba(255, 255, 255, 0.1);
+}
+
+html, body { background: #050505; }
+::selection { background: var(--lime); color: #050505; }
+
+/* ---------- Robot stage: transparent canvas above the page, clicks pass through ---------- */
+.robot-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+.robot-stage canvas { display: block; }
+/* the 3D library re-enables pointer events on its own wrapper; force pass-through so the page stays clickable */
+.robot-stage,
+.robot-stage * { pointer-events: none !important; }
+
+.robot-bubble {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 6;
+  pointer-events: none;
+  will-change: transform;
+}
+.robot-bubble span {
+  position: absolute;
+  right: 18px;
+  bottom: 6px;
+  width: max-content;
+  max-width: min(260px, 60vw);
+  padding: 11px 16px;
+  background: var(--lime);
+  color: #050505;
+  font: 800 15px/1.25 var(--font-body);
+  letter-spacing: -0.01em;
+  rotate: -2deg;
+  border-radius: 16px 16px 4px 16px;
+  box-shadow: 0 10px 30px -10px rgba(198, 255, 0, 0.6);
+  opacity: 0;
+  scale: 0.6;
+  transform-origin: 100% 100%;
+  transition: opacity 0.25s, scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.robot-bubble.is-on span { opacity: 1; scale: 1; }
+
+/* ---------- Background: black void + lime grid floor rolling toward you ---------- */
+.deal-room-root::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(198, 255, 0, 0.16), transparent 70%),
+    radial-gradient(ellipse 50% 50% at 80% 0%, rgba(198, 255, 0, 0.05), transparent 70%);
+}
+.deal-room-root::after {
+  content: '';
+  position: fixed;
+  left: -50%;
+  right: -50%;
+  bottom: -40vh;
+  height: 120vh;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--lime-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--lime-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: linear-gradient(to top, #000 15%, transparent 62%);
+  mask-image: linear-gradient(to top, #000 15%, transparent 62%);
+  transform-origin: 50% 100%;
+  /* transform-only animation: runs on the compositor, no repaints */
+  animation: grid-roll 1.6s linear infinite;
+}
+@keyframes grid-roll {
+  from { transform: perspective(420px) rotateX(64deg) translateY(0); }
+  to { transform: perspective(420px) rotateX(64deg) translateY(64px); }
+}
+
+/* content sits above the background; the fixed nav, rail and proof bar keep their own higher layers (850-900) */
+.deal-room-root main { position: relative; z-index: 2; }
+
+.deal-section--obsidian,
+.deal-section--bone,
+.hero-cold-open {
+  background: transparent;
+  color: var(--bone);
+}
+
+/* ---------- Type ---------- */
+.brass-italic {
+  color: var(--lime);
+  padding-right: 0.08em; /* stop italic glyphs clipping */
+}
+.hero-headline--base { color: var(--bone); opacity: 1; }
+.hero-bg-letters { -webkit-text-stroke: 1px rgba(198, 255, 0, 0.07); }
+
+/* keep the hero copy clear of the robot on desktop */
+@media (min-width: 1024px) {
+  .hero-main-content { max-width: min(64%, 980px); margin-left: 0; }
+}
+
+.ledger-col__num,
+.room-panel__metric-val,
+.vc-meta-val { color: #fff; }
+.ledger-col__label,
+.chapter-label-num { color: var(--lime); }
+
+/* ---------- Surfaces ---------- */
+.deal-topbar {
+  background: rgba(5, 5, 5, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom-color: var(--line);
+}
+.proof-bar {
+  background: #0d0d0d;
+  border: 1px solid var(--lime-line);
+  border-radius: 999px;
+}
+.proof-bar__item:hover { color: var(--lime); }
+
+.hero-ledger { background: rgba(5, 5, 5, 0.85); border-top-color: var(--line); }
+.ledger-col { border-right-color: var(--line); }
+.ledger-col:hover { background: var(--lime-dim); }
+
+.room-panel,
+.room-panel:nth-child(even),
+.vc-card,
+.voice-card,
+.build-row {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: border-color 0.25s, background-color 0.25s, transform 0.25s var(--ease-editorial);
+}
+.vc-card:hover,
+.voice-card:hover,
+.build-row:hover,
+.room-panel:hover {
+  background: var(--card-hi);
+  border-color: var(--lime);
+}
+.vc-card--featured { border-color: var(--lime-line); }
+
+/* builds: rows become stacked cards */
+.builds-list { display: flex; flex-direction: column; gap: 14px; }
+.build-row { border-bottom: 1px solid var(--line); padding-inline: clamp(18px, 3vw, 36px); }
+.build-row:hover { color: var(--bone); padding-inline: clamp(18px, 3vw, 36px); }
+.build-row:hover .build-row__year,
+.build-row:hover .build-row__desc,
+.build-row:hover .build-row__stat { color: var(--stone); }
+.build-row:hover .build-row__tag { color: var(--bone); border-color: var(--lime); }
+.build-row:hover .build-row__arrow { color: var(--lime); }
+
+.voices-masonry { gap: 14px; border: 0; }
+.voice-card { border: 1px solid var(--line); }
+.voice-card__quote-mark { color: var(--lime); }
+
+.brand-row { border-bottom-color: var(--line); transition: background 0.3s, padding 0.3s var(--ease-editorial); }
+@media (hover: hover) {
+  .brand-row:hover { background: linear-gradient(90deg, var(--lime-dim), transparent 70%); padding-left: 14px; }
+}
+
+.folded-strength-item,
+.build-row__tag,
+.brand-tab-btn { border-radius: 999px; }
+.brand-tab-btn.is-active { background: var(--lime); color: #050505; border-color: var(--lime); }
+
+/* ---------- Buttons ---------- */
+.deal-btn-solid,
+.deal-topbar__cta {
+  background: var(--lime);
+  color: #050505;
+  border: 0;
+  border-radius: 999px;
+  transition: transform 0.25s var(--ease-editorial), box-shadow 0.3s;
+}
+.deal-topbar__cta { padding: 9px 18px; }
+.deal-btn-solid:hover,
+.deal-topbar__cta:hover {
+  background: var(--lime);
+  color: #050505;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 36px -8px rgba(198, 255, 0, 0.7);
+}
+
+/* ---------- Intro curtain ---------- */
+.deal-intro__half { background: #050505; }
+.deal-intro__bar { background: var(--lime); box-shadow: 0 0 16px var(--lime); }
+.deal-intro__tag, .deal-intro__counter { color: var(--lime); }
+
+.deal-grain { display: none; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .hero-cold-open { padding-top: 96px; }
+  .hero-headline { font-size: clamp(2.4rem, 10.5vw, 3.4rem); }
+  .room-panel,
+  .vc-card,
+  .voice-card,
+  .build-row { border-radius: 14px; }
+  .voices-masonry { gap: 10px; }
+  .proof-bar { display: none; } /* the robot owns the bottom corner on phones */
+  .robot-bubble span { font-size: 13px; max-width: 62vw; }
+}
+
+/* ---------- Scroll reveal (class added by JS, so content stays visible without it) ---------- */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 40px, 0);
+  transition: opacity 0.7s ease var(--reveal-delay, 0ms), transform 0.9s var(--ease-editorial) var(--reveal-delay, 0ms);
+}
+.reveal.is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; }
+  .deal-room-root::after { animation: none; transform: perspective(420px) rotateX(64deg); }
+}
+
+/* ---------- Cursor ring: decoration around the REAL pointer (native cursor is never hidden) ----------
+   The outer element only moves (transform); the circle is a child layer that grows. Putting `scale`
+   on the moving element multiplied its translate (x 942 -> 1601), flinging the ring off the pointer. */
+.neo-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  z-index: 100000;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform;
+  transition: opacity 0.2s;
+}
+.neo-cursor-ring::before {
+  content: '';
+  position: absolute;
+  left: -17px;
+  top: -17px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(198, 255, 0, 0.75);
+  transition: scale 0.3s var(--ease-editorial), background-color 0.3s;
+}
+html.neo-cursor-on .neo-cursor-ring { opacity: 1; }
+.neo-cursor-ring.is-hover::before { scale: 1.7; background-color: var(--lime-dim); }
+.neo-cursor-ring.is-down::before { scale: 0.75; }
