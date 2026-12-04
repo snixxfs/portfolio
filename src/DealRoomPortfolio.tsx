@@ -148,33 +148,6 @@ export function DealRoomPortfolio() {
     return () => { isMounted = false }
   }, [])
 
-  // 3. Ultra-Smooth Scroll (Lenis) synced directly with GSAP Ticker
-  useEffect(() => {
-    const lenis = new Lenis({
-      duration: 1.35,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      orientation: 'vertical',
-      gestureOrientation: 'vertical',
-      smoothWheel: true,
-      wheelMultiplier: 1.0,
-      touchMultiplier: 1.6,
-      infinite: false,
-    })
-
-    lenis.on('scroll', ScrollTrigger.update)
-
-    const tickerCb = (time: number) => {
-      lenis.raf(time * 1000)
-    }
-    gsap.ticker.add(tickerCb)
-    gsap.ticker.lagSmoothing(0)
-
-    return () => {
-      gsap.ticker.remove(tickerCb)
-      lenis.destroy()
-    }
-  }, [])
-
   // 4. Cinematic Intro Curtain Animation (~1.8s)
   useEffect(() => {
     if (introDismissed) return
