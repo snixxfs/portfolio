@@ -189,67 +189,6 @@ export function DealRoomPortfolio() {
     }
   }, [introDismissed])
 
-  // 5. Custom Cursor (Bone dot -> Brass ring)
-  useEffect(() => {
-    const cursor = cursorRef.current
-    if (!cursor) return
-    const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches
-    if (!isFinePointer) return
-
-    const move = (e: MouseEvent) => {
-      gsap.to(cursor, {
-        x: e.clientX,
-        y: e.clientY,
-        duration: 0.12,
-        ease: 'power2.out',
-      })
-    }
-    window.addEventListener('mousemove', move)
-    return () => window.removeEventListener('mousemove', move)
-  }, [])
-
-  // 6. Hero Spotlight Interaction (CSS Mask with gsap.quickTo)
-  useEffect(() => {
-    const hero = heroRef.current
-    if (!hero) return
-
-    const xTo = gsap.quickTo(hero, '--spotlight-x', { duration: 0.4, ease: 'power2.out', unit: 'px' })
-    const yTo = gsap.quickTo(hero, '--spotlight-y', { duration: 0.4, ease: 'power2.out', unit: 'px' })
-
-    const handleMouseMove = (e: MouseEvent) => {
-      const rect = hero.getBoundingClientRect()
-      const x = e.clientX - rect.left
-      const y = e.clientY - rect.top
-      xTo(x)
-      yTo(y)
-    }
-
-    // Auto-drift for touch or idle
-    const isTouch = window.matchMedia('(pointer: coarse)').matches
-    let tween: gsap.core.Tween | null = null
-    if (isTouch) {
-      const state = { pct: 20 }
-      tween = gsap.to(state, {
-        pct: 80,
-        duration: 4,
-        repeat: -1,
-        yoyo: true,
-        ease: 'sine.inOut',
-        onUpdate: () => {
-          hero.style.setProperty('--spotlight-x', `${state.pct}%`)
-          hero.style.setProperty('--spotlight-y', '45%')
-        },
-      })
-    } else {
-      hero.addEventListener('mousemove', handleMouseMove)
-    }
-
-    return () => {
-      hero.removeEventListener('mousemove', handleMouseMove)
-      if (tween) tween.kill()
-    }
-  }, [])
-
   // 7. Scroll Spy & Global Frame States (TopBar hide/show, Proof Bar, Chapter Rail)
   useEffect(() => {
     const chapters = [
