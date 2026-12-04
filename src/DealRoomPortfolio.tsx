@@ -52,10 +52,45 @@ export function DealRoomPortfolio() {
   // Local Bengaluru time
   const [bengaluruTime, setBengaluruTime] = useState('')
 
-  const cursorRef = useRef<HTMLDivElement>(null)
-  const heroRef = useRef<HTMLElement>(null)
   const emailLinkRef = useRef<HTMLAnchorElement>(null)
   const lastScrollY = useRef(0)
+  const reduced = useReducedMotion()
+
+  // Scroll reveals: JS only flips a class on enter; the CSS transition runs on the compositor
+  useEffect(() => {
+    if (reduced) return
+    const els = document.querySelectorAll<HTMLElement>(
+      '.deal-section h2, .deal-section h3.serif, .chapter-label-strip, .brand-row, .vc-card, .build-row, .voice-card, .close-timeline__step, .close-stack-col, .close-cert-row, .folded-strength-item',
+    )
+    const io = new IntersectionObserver(
+      (entries) => {
+        let n = 0
+        for (const e of entries) {
+          if (!e.isIntersecting) continue
+          const el = e.target as HTMLElement
+          el.style.setProperty('--reveal-delay', `${Math.min(n++, 8) * 60}ms`)
+          el.classList.add('is-in')
+          // drop the reveal transition afterwards so hover tilt stays snappy
+          el.addEventListener('transitionend', () => el.classList.remove('reveal', 'is-in'), { once: true })
+          io.unobserve(el)
+        }
+      },
+      { rootMargin: '0px 0px -8% 0px' },
+    )
+    els.forEach((el) => { el.classList.add('reveal'); io.observe(el) })
+    return () => io.disconnect()
+  }, [reduced])
+
+  // Hero entrance once the intro curtain lifts
+  useEffect(() => {
+    if (!introSplitting || reduced) return
+    const ctx = gsap.context(() => {
+      gsap.from('.hero-top-tag, .hero-spotlight-wrap, .hero-subsentence, .hero-actions, .ledger-col', {
+        y: 40, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: 0.08, delay: 0.25, clearProps: 'transform,opacity',
+      })
+    })
+    return () => ctx.revert()
+  }, [introSplitting, reduced])
 
   // 1. Live Bengaluru Time Clock
   useEffect(() => {
