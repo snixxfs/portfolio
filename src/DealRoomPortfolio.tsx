@@ -356,6 +356,9 @@ export function DealRoomPortfolio() {
   }
 
   const copyEmailToClipboard = () => {
+    const mail = () => { window.location.href = `mailto:${dealRoomData.profile.email}` }
+    // clipboard is missing or blocked in some in-app browsers / insecure contexts: open the mail app instead
+    if (!navigator.clipboard) return mail()
     navigator.clipboard.writeText(dealRoomData.profile.email).then(() => {
       setCopiedEmail(true)
       setTimeout(() => setCopiedEmail(false), 2400)
