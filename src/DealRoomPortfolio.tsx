@@ -381,15 +381,6 @@ export function DealRoomPortfolio() {
         Skip to deal file
       </a>
 
-      {/* Custom Cursor */}
-      <div
-        className={`deal-cursor ${cursorHover ? 'deal-cursor--hover' : ''}`}
-        ref={cursorRef}
-        aria-hidden="true"
-      >
-        <span className="deal-cursor__label">{cursorLabel}</span>
-      </div>
-
       {/* Intro Screen (Cinematic Split-Screen Opening Reveal) */}
       {!introDismissed && (
         <aside
